@@ -1,0 +1,27 @@
+Case ID,Rack ID,Week Starting,Opened Date,Shift,Build Line,Failure Stage,Primary Defect,Severity,Status,Root Cause,Containment or Corrective Action,Closed Date,Days to Close
+QRQC-001,RACK-001,2026-08-03,2026-08-03,Day,Line B,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-08-04,1
+QRQC-005,RACK-005,2026-08-03,2026-08-05,Day,Line A,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-08-10,5
+QRQC-008,RACK-008,2026-08-03,2026-08-06,Night,Line A,Firmware,Firmware version mismatch,Medium,Closed,Incorrect image revision confirmed,Load approved firmware and verify reported version,2026-08-08,2
+QRQC-012,RACK-012,2026-08-10,2026-08-10,Night,Line A,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-08-13,3
+QRQC-015,RACK-015,2026-08-10,2026-08-12,Day,Line A,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-08-18,6
+QRQC-019,RACK-019,2026-08-10,2026-08-14,Day,Line B,Diagnostics,Hardware self-test failure,High,Closed,Failed component confirmed by substitution,Replace failed component and repeat hardware self-test,2026-08-18,4
+QRQC-022,RACK-022,2026-08-17,2026-08-17,Night,Line B,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-08-21,4
+QRQC-024,RACK-024,2026-08-17,2026-08-18,Night,Line A,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-08-24,6
+QRQC-028,RACK-028,2026-08-17,2026-08-20,Night,Line B,Diagnostics,Hardware self-test failure,High,Closed,Failed component confirmed by substitution,Replace failed component and repeat hardware self-test,2026-08-24,4
+QRQC-031,RACK-031,2026-08-24,2026-08-24,Day,Line B,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-08-28,4
+QRQC-035,RACK-035,2026-08-24,2026-08-26,Day,Line A,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-08-28,2
+QRQC-039,RACK-039,2026-08-24,2026-08-28,Day,Line A,Network,Incorrect port mapping,Medium,Closed,Label and port map mismatch confirmed,Correct labels and validate against the port map,2026-09-03,6
+QRQC-042,RACK-042,2026-08-31,2026-08-31,Night,Line A,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-09-06,6
+QRQC-046,RACK-046,2026-08-31,2026-09-02,Night,Line B,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-09-06,4
+QRQC-050,RACK-050,2026-08-31,2026-09-04,Night,Line A,Inventory,BOM mismatch,Medium,Closed,Incorrect component revision confirmed,Replace the component and verify the BOM,2026-09-06,2
+QRQC-053,RACK-053,2026-09-07,2026-09-08,Day,Line A,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-09-10,2
+QRQC-056,RACK-056,2026-09-07,2026-09-09,Night,Line A,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-09-14,5
+QRQC-059,RACK-059,2026-09-07,2026-09-11,Day,Line A,Inventory,BOM mismatch,Medium,Closed,Incorrect component revision confirmed,Replace the component and verify the BOM,2026-09-13,2
+QRQC-062,RACK-062,2026-09-14,2026-09-14,Night,Line A,Firmware,Firmware version mismatch,Medium,Closed,Incorrect image revision confirmed,Load approved firmware and verify reported version,2026-09-16,2
+QRQC-065,RACK-065,2026-09-14,2026-09-16,Day,Line A,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-09-21,5
+QRQC-074,RACK-074,2026-09-21,2026-09-22,Night,Line A,Fiber link,Fiber end-face contamination,Medium,Closed,Inspection confirmed contamination,Clean and inspect connector then repeat link test,2026-09-27,5
+QRQC-078,RACK-078,2026-09-21,2026-09-24,Night,Line A,Diagnostics,Hardware self-test failure,High,Closed,Failed component confirmed by substitution,Replace failed component and repeat hardware self-test,2026-09-27,3
+QRQC-086,RACK-086,2026-09-28,2026-09-30,Night,Line A,Inventory,BOM mismatch,Medium,Closed,Incorrect component revision confirmed,Replace the component and verify the BOM,2026-10-02,2
+QRQC-090,RACK-090,2026-09-28,2026-10-02,Night,Line A,Firmware,Firmware version mismatch,Medium,Open,Investigation in progress,Hold rack release pending investigation,,
+QRQC-095,RACK-095,2026-10-05,2026-10-07,Day,Line A,Inventory,BOM mismatch,Medium,Open,Investigation in progress,Hold rack release pending investigation,,
+QRQC-107,RACK-107,2026-10-12,2026-10-15,Day,Line A,Network,Incorrect port mapping,Medium,Open,Investigation in progress,Hold rack release pending investigation,,

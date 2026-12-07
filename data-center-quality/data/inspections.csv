@@ -1,0 +1,121 @@
+Rack ID,Week Starting,Inspection Date,Shift,Build Line,First Pass,Failure Stage,Primary Defect
+RACK-001,2026-08-03,2026-08-03,Day,Line B,Fail,Fiber link,Fiber end-face contamination
+RACK-002,2026-08-03,2026-08-03,Night,Line A,Pass,,
+RACK-003,2026-08-03,2026-08-04,Day,Line A,Pass,,
+RACK-004,2026-08-03,2026-08-04,Night,Line B,Pass,,
+RACK-005,2026-08-03,2026-08-05,Day,Line A,Fail,Fiber link,Fiber end-face contamination
+RACK-006,2026-08-03,2026-08-05,Night,Line A,Pass,,
+RACK-007,2026-08-03,2026-08-06,Day,Line B,Pass,,
+RACK-008,2026-08-03,2026-08-06,Night,Line A,Fail,Firmware,Firmware version mismatch
+RACK-009,2026-08-03,2026-08-07,Day,Line A,Pass,,
+RACK-010,2026-08-03,2026-08-07,Night,Line B,Pass,,
+RACK-011,2026-08-10,2026-08-10,Day,Line A,Pass,,
+RACK-012,2026-08-10,2026-08-10,Night,Line A,Fail,Fiber link,Fiber end-face contamination
+RACK-013,2026-08-10,2026-08-11,Day,Line B,Pass,,
+RACK-014,2026-08-10,2026-08-11,Night,Line A,Pass,,
+RACK-015,2026-08-10,2026-08-12,Day,Line A,Fail,Fiber link,Fiber end-face contamination
+RACK-016,2026-08-10,2026-08-12,Night,Line B,Pass,,
+RACK-017,2026-08-10,2026-08-13,Day,Line A,Pass,,
+RACK-018,2026-08-10,2026-08-13,Night,Line A,Pass,,
+RACK-019,2026-08-10,2026-08-14,Day,Line B,Fail,Diagnostics,Hardware self-test failure
+RACK-020,2026-08-10,2026-08-14,Night,Line A,Pass,,
+RACK-021,2026-08-17,2026-08-17,Day,Line A,Pass,,
+RACK-022,2026-08-17,2026-08-17,Night,Line B,Fail,Fiber link,Fiber end-face contamination
+RACK-023,2026-08-17,2026-08-18,Day,Line A,Pass,,
+RACK-024,2026-08-17,2026-08-18,Night,Line A,Fail,Fiber link,Fiber end-face contamination
+RACK-025,2026-08-17,2026-08-19,Day,Line B,Pass,,
+RACK-026,2026-08-17,2026-08-19,Night,Line A,Pass,,
+RACK-027,2026-08-17,2026-08-20,Day,Line A,Pass,,
+RACK-028,2026-08-17,2026-08-20,Night,Line B,Fail,Diagnostics,Hardware self-test failure
+RACK-029,2026-08-17,2026-08-21,Day,Line A,Pass,,
+RACK-030,2026-08-17,2026-08-21,Night,Line A,Pass,,
+RACK-031,2026-08-24,2026-08-24,Day,Line B,Fail,Fiber link,Fiber end-face contamination
+RACK-032,2026-08-24,2026-08-24,Night,Line A,Pass,,
+RACK-033,2026-08-24,2026-08-25,Day,Line A,Pass,,
+RACK-034,2026-08-24,2026-08-25,Night,Line B,Pass,,
+RACK-035,2026-08-24,2026-08-26,Day,Line A,Fail,Fiber link,Fiber end-face contamination
+RACK-036,2026-08-24,2026-08-26,Night,Line A,Pass,,
+RACK-037,2026-08-24,2026-08-27,Day,Line B,Pass,,
+RACK-038,2026-08-24,2026-08-27,Night,Line A,Pass,,
+RACK-039,2026-08-24,2026-08-28,Day,Line A,Fail,Network,Incorrect port mapping
+RACK-040,2026-08-24,2026-08-28,Night,Line B,Pass,,
+RACK-041,2026-08-31,2026-08-31,Day,Line A,Pass,,
+RACK-042,2026-08-31,2026-08-31,Night,Line A,Fail,Fiber link,Fiber end-face contamination
+RACK-043,2026-08-31,2026-09-01,Day,Line B,Pass,,
+RACK-044,2026-08-31,2026-09-01,Night,Line A,Pass,,
+RACK-045,2026-08-31,2026-09-02,Day,Line A,Pass,,
+RACK-046,2026-08-31,2026-09-02,Night,Line B,Fail,Fiber link,Fiber end-face contamination
+RACK-047,2026-08-31,2026-09-03,Day,Line A,Pass,,
+RACK-048,2026-08-31,2026-09-03,Night,Line A,Pass,,
+RACK-049,2026-08-31,2026-09-04,Day,Line B,Pass,,
+RACK-050,2026-08-31,2026-09-04,Night,Line A,Fail,Inventory,BOM mismatch
+RACK-051,2026-09-07,2026-09-07,Day,Line A,Pass,,
+RACK-052,2026-09-07,2026-09-07,Night,Line B,Pass,,
+RACK-053,2026-09-07,2026-09-08,Day,Line A,Fail,Fiber link,Fiber end-face contamination
+RACK-054,2026-09-07,2026-09-08,Night,Line A,Pass,,
+RACK-055,2026-09-07,2026-09-09,Day,Line B,Pass,,
+RACK-056,2026-09-07,2026-09-09,Night,Line A,Fail,Fiber link,Fiber end-face contamination
+RACK-057,2026-09-07,2026-09-10,Day,Line A,Pass,,
+RACK-058,2026-09-07,2026-09-10,Night,Line B,Pass,,
+RACK-059,2026-09-07,2026-09-11,Day,Line A,Fail,Inventory,BOM mismatch
+RACK-060,2026-09-07,2026-09-11,Night,Line A,Pass,,
+RACK-061,2026-09-14,2026-09-14,Day,Line B,Pass,,
+RACK-062,2026-09-14,2026-09-14,Night,Line A,Fail,Firmware,Firmware version mismatch
+RACK-063,2026-09-14,2026-09-15,Day,Line A,Pass,,
+RACK-064,2026-09-14,2026-09-15,Night,Line B,Pass,,
+RACK-065,2026-09-14,2026-09-16,Day,Line A,Fail,Fiber link,Fiber end-face contamination
+RACK-066,2026-09-14,2026-09-16,Night,Line A,Pass,,
+RACK-067,2026-09-14,2026-09-17,Day,Line B,Pass,,
+RACK-068,2026-09-14,2026-09-17,Night,Line A,Pass,,
+RACK-069,2026-09-14,2026-09-18,Day,Line A,Pass,,
+RACK-070,2026-09-14,2026-09-18,Night,Line B,Pass,,
+RACK-071,2026-09-21,2026-09-21,Day,Line A,Pass,,
+RACK-072,2026-09-21,2026-09-21,Night,Line A,Pass,,
+RACK-073,2026-09-21,2026-09-22,Day,Line B,Pass,,
+RACK-074,2026-09-21,2026-09-22,Night,Line A,Fail,Fiber link,Fiber end-face contamination
+RACK-075,2026-09-21,2026-09-23,Day,Line A,Pass,,
+RACK-076,2026-09-21,2026-09-23,Night,Line B,Pass,,
+RACK-077,2026-09-21,2026-09-24,Day,Line A,Pass,,
+RACK-078,2026-09-21,2026-09-24,Night,Line A,Fail,Diagnostics,Hardware self-test failure
+RACK-079,2026-09-21,2026-09-25,Day,Line B,Pass,,
+RACK-080,2026-09-21,2026-09-25,Night,Line A,Pass,,
+RACK-081,2026-09-28,2026-09-28,Day,Line A,Pass,,
+RACK-082,2026-09-28,2026-09-28,Night,Line B,Pass,,
+RACK-083,2026-09-28,2026-09-29,Day,Line A,Pass,,
+RACK-084,2026-09-28,2026-09-29,Night,Line A,Pass,,
+RACK-085,2026-09-28,2026-09-30,Day,Line B,Pass,,
+RACK-086,2026-09-28,2026-09-30,Night,Line A,Fail,Inventory,BOM mismatch
+RACK-087,2026-09-28,2026-10-01,Day,Line A,Pass,,
+RACK-088,2026-09-28,2026-10-01,Night,Line B,Pass,,
+RACK-089,2026-09-28,2026-10-02,Day,Line A,Pass,,
+RACK-090,2026-09-28,2026-10-02,Night,Line A,Fail,Firmware,Firmware version mismatch
+RACK-091,2026-10-05,2026-10-05,Day,Line B,Pass,,
+RACK-092,2026-10-05,2026-10-05,Night,Line A,Pass,,
+RACK-093,2026-10-05,2026-10-06,Day,Line A,Pass,,
+RACK-094,2026-10-05,2026-10-06,Night,Line B,Pass,,
+RACK-095,2026-10-05,2026-10-07,Day,Line A,Fail,Inventory,BOM mismatch
+RACK-096,2026-10-05,2026-10-07,Night,Line A,Pass,,
+RACK-097,2026-10-05,2026-10-08,Day,Line B,Pass,,
+RACK-098,2026-10-05,2026-10-08,Night,Line A,Pass,,
+RACK-099,2026-10-05,2026-10-09,Day,Line A,Pass,,
+RACK-100,2026-10-05,2026-10-09,Night,Line B,Pass,,
+RACK-101,2026-10-12,2026-10-12,Day,Line A,Pass,,
+RACK-102,2026-10-12,2026-10-12,Night,Line A,Pass,,
+RACK-103,2026-10-12,2026-10-13,Day,Line B,Pass,,
+RACK-104,2026-10-12,2026-10-13,Night,Line A,Pass,,
+RACK-105,2026-10-12,2026-10-14,Day,Line A,Pass,,
+RACK-106,2026-10-12,2026-10-14,Night,Line B,Pass,,
+RACK-107,2026-10-12,2026-10-15,Day,Line A,Fail,Network,Incorrect port mapping
+RACK-108,2026-10-12,2026-10-15,Night,Line A,Pass,,
+RACK-109,2026-10-12,2026-10-16,Day,Line B,Pass,,
+RACK-110,2026-10-12,2026-10-16,Night,Line A,Pass,,
+RACK-111,2026-10-19,2026-10-19,Day,Line A,Pass,,
+RACK-112,2026-10-19,2026-10-19,Night,Line B,Pass,,
+RACK-113,2026-10-19,2026-10-20,Day,Line A,Pass,,
+RACK-114,2026-10-19,2026-10-20,Night,Line A,Pass,,
+RACK-115,2026-10-19,2026-10-21,Day,Line B,Pass,,
+RACK-116,2026-10-19,2026-10-21,Night,Line A,Pass,,
+RACK-117,2026-10-19,2026-10-22,Day,Line A,Pass,,
+RACK-118,2026-10-19,2026-10-22,Night,Line B,Pass,,
+RACK-119,2026-10-19,2026-10-23,Day,Line A,Pass,,
+RACK-120,2026-10-19,2026-10-23,Night,Line A,Pass,,

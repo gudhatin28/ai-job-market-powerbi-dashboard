@@ -1,0 +1,221 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "00000000000000000013",
+  "position": {
+    "x": 24,
+    "y": 312,
+    "z": 19000,
+    "height": 384,
+    "width": 1230,
+    "tabOrder": 19000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QRQC Cases"
+                    }
+                  },
+                  "Property": "Case ID"
+                }
+              },
+              "queryRef": "QRQC Cases.Case ID",
+              "nativeQueryRef": "Case ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QRQC Cases"
+                    }
+                  },
+                  "Property": "Rack ID"
+                }
+              },
+              "queryRef": "QRQC Cases.Rack ID",
+              "nativeQueryRef": "Rack ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QRQC Cases"
+                    }
+                  },
+                  "Property": "Opened Date"
+                }
+              },
+              "queryRef": "QRQC Cases.Opened Date",
+              "nativeQueryRef": "Opened Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QRQC Cases"
+                    }
+                  },
+                  "Property": "Primary Defect"
+                }
+              },
+              "queryRef": "QRQC Cases.Primary Defect",
+              "nativeQueryRef": "Primary Defect"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QRQC Cases"
+                    }
+                  },
+                  "Property": "Severity"
+                }
+              },
+              "queryRef": "QRQC Cases.Severity",
+              "nativeQueryRef": "Severity"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QRQC Cases"
+                    }
+                  },
+                  "Property": "Status"
+                }
+              },
+              "queryRef": "QRQC Cases.Status",
+              "nativeQueryRef": "Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QRQC Cases"
+                    }
+                  },
+                  "Property": "Root Cause"
+                }
+              },
+              "queryRef": "QRQC Cases.Root Cause",
+              "nativeQueryRef": "Root Cause"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QRQC Cases"
+                    }
+                  },
+                  "Property": "Containment or Corrective Action"
+                }
+              },
+              "queryRef": "QRQC Cases.Containment or Corrective Action",
+              "nativeQueryRef": "Containment or Corrective Action"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QRQC Cases"
+                    }
+                  },
+                  "Property": "Closed Date"
+                }
+              },
+              "queryRef": "QRQC Cases.Closed Date",
+              "nativeQueryRef": "Closed Date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "QRQC Cases"
+                    }
+                  },
+                  "Property": "Days to Close"
+                }
+              },
+              "queryRef": "QRQC Cases.Days to Close",
+              "nativeQueryRef": "Days to Close"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "QRQC Cases"
+                  }
+                },
+                "Property": "Opened Date"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Case register'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#112B46'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -6,6 +6,10 @@ An end-to-end business intelligence project that turns public AI, ML, and Data S
 
 ![Dashboard overview](overview.png)
 
+## Related portfolio project
+
+[Data Center Hardware Quality Dashboard](data-center-quality/) applies the same Power BI and data-validation workflow to rack acceptance testing and QRQC follow-up using synthetic data.
+
 ## Executive Summary
 
 This project demonstrates more than dashboard formatting. It shows the workflow behind an analyst deliverable: understanding the source, defining fields, checking data quality, choosing defensible metrics, building interactive Power BI views, and documenting limitations so the results are not overstated.

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 570" role="img" aria-labelledby="title desc">
+<title id="title">Data Center Hardware Quality</title><desc id="desc">120 synthetic rack inspections. First-pass yield is 78.3 percent. 26 first-pass failures and three open QRQC cases. Weekly yield rises from 70 to 100 percent. Fiber link is the largest failure stage with 14.</desc>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect width="1110" height="570" rx="18" fill="#f2f7fb"/>
+<text x="28" y="55" fill="#122b46" font-size="32" font-weight="700" text-anchor="start">Data Center Hardware Quality</text>
+<text x="28" y="83" fill="#48647c" font-size="16" font-weight="400" text-anchor="start">Rack acceptance testing · August–October 2026 · Synthetic data</text>
+<rect x="28" y="113" width="252" height="94" rx="13" fill="white" stroke="#dce9f1"/>
+<text x="44" y="143" fill="#48647c" font-size="15" font-weight="400" text-anchor="start">Racks tested</text>
+<text x="44" y="180" fill="#122b46" font-size="30" font-weight="700" text-anchor="start">120</text>
+<rect x="295" y="113" width="252" height="94" rx="13" fill="white" stroke="#dce9f1"/>
+<text x="311" y="143" fill="#48647c" font-size="15" font-weight="400" text-anchor="start">First-pass yield</text>
+<text x="311" y="180" fill="#122b46" font-size="30" font-weight="700" text-anchor="start">78.3%</text>
+<rect x="562" y="113" width="252" height="94" rx="13" fill="white" stroke="#dce9f1"/>
+<text x="578" y="143" fill="#48647c" font-size="15" font-weight="400" text-anchor="start">First-pass failures</text>
+<text x="578" y="180" fill="#122b46" font-size="30" font-weight="700" text-anchor="start">26</text>
+<rect x="829" y="113" width="252" height="94" rx="13" fill="white" stroke="#dce9f1"/>
+<text x="845" y="143" fill="#48647c" font-size="15" font-weight="400" text-anchor="start">Open QRQC cases</text>
+<text x="845" y="180" fill="#122b46" font-size="30" font-weight="700" text-anchor="start">3</text>
+<rect x="28" y="226" width="609" height="318" rx="13" fill="white" stroke="#dce9f1"/>
+<rect x="652" y="226" width="430" height="318" rx="13" fill="white" stroke="#dce9f1"/>
+<text x="48" y="264" fill="#122b46" font-size="19" font-weight="700" text-anchor="start">Weekly first-pass yield</text>
+<text x="672" y="264" fill="#122b46" font-size="19" font-weight="700" text-anchor="start">First-pass failures by stage</text>
+<text x="97" y="495" fill="#48647c" font-size="12" font-weight="400" text-anchor="end">60%</text>
+<line x1="104" y1="491" x2="613" y2="491" stroke="#dce9f1"/>
+<text x="97" y="446" fill="#48647c" font-size="12" font-weight="400" text-anchor="end">70%</text>
+<line x1="104" y1="442" x2="613" y2="442" stroke="#dce9f1"/>
+<text x="97" y="397" fill="#48647c" font-size="12" font-weight="400" text-anchor="end">80%</text>
+<line x1="104" y1="393" x2="613" y2="393" stroke="#dce9f1"/>
+<text x="97" y="348" fill="#48647c" font-size="12" font-weight="400" text-anchor="end">90%</text>
+<line x1="104" y1="344" x2="613" y2="344" stroke="#dce9f1"/>
+<text x="97" y="299" fill="#48647c" font-size="12" font-weight="400" text-anchor="end">100%</text>
+<line x1="104" y1="295" x2="613" y2="295" stroke="#dce9f1"/>
+<polyline points="118,442 163,442 208,442 253,442 298,442 343,442 388,393 433,393 478,393 523,344 568,344 613,295" fill="none" stroke="#087e81" stroke-width="3.2" stroke-linejoin="round"/>
+<circle cx="118" cy="442" r="4" fill="#087e81"/>
+<circle cx="163" cy="442" r="4" fill="#087e81"/>
+<circle cx="208" cy="442" r="4" fill="#087e81"/>
+<circle cx="253" cy="442" r="4" fill="#087e81"/>
+<circle cx="298" cy="442" r="4" fill="#087e81"/>
+<circle cx="343" cy="442" r="4" fill="#087e81"/>
+<circle cx="388" cy="393" r="4" fill="#087e81"/>
+<circle cx="433" cy="393" r="4" fill="#087e81"/>
+<circle cx="478" cy="393" r="4" fill="#087e81"/>
+<circle cx="523" cy="344" r="4" fill="#087e81"/>
+<circle cx="568" cy="344" r="4" fill="#087e81"/>
+<circle cx="613" cy="295" r="4" fill="#087e81"/>
+<text x="118" y="517" fill="#48647c" font-size="12" font-weight="400" text-anchor="middle">Aug 03</text>
+<text x="298" y="517" fill="#48647c" font-size="12" font-weight="400" text-anchor="middle">Aug 31</text>
+<text x="478" y="517" fill="#48647c" font-size="12" font-weight="400" text-anchor="middle">Sep 28</text>
+<text x="613" y="517" fill="#48647c" font-size="12" font-weight="400" text-anchor="middle">Oct 19</text>
+<text x="672" y="312" fill="#48647c" font-size="14" font-weight="400" text-anchor="start">Fiber link</text>
+<rect x="776" y="297" width="252" height="19" rx="4" fill="#cb6736"/>
+<text x="1037" y="312" fill="#122b46" font-size="14" font-weight="700" text-anchor="start">14</text>
+<text x="672" y="356" fill="#48647c" font-size="14" font-weight="400" text-anchor="start">Inventory</text>
+<rect x="776" y="341" width="72" height="19" rx="4" fill="#087e81"/>
+<text x="857" y="356" fill="#122b46" font-size="14" font-weight="700" text-anchor="start">4</text>
+<text x="672" y="400" fill="#48647c" font-size="14" font-weight="400" text-anchor="start">Diagnostics</text>
+<rect x="776" y="385" width="54" height="19" rx="4" fill="#087e81"/>
+<text x="839" y="400" fill="#122b46" font-size="14" font-weight="700" text-anchor="start">3</text>
+<text x="672" y="444" fill="#48647c" font-size="14" font-weight="400" text-anchor="start">Firmware</text>
+<rect x="776" y="429" width="54" height="19" rx="4" fill="#087e81"/>
+<text x="839" y="444" fill="#122b46" font-size="14" font-weight="700" text-anchor="start">3</text>
+<text x="672" y="488" fill="#48647c" font-size="14" font-weight="400" text-anchor="start">Network</text>
+<rect x="776" y="473" width="36" height="19" rx="4" fill="#087e81"/>
+<text x="821" y="488" fill="#122b46" font-size="14" font-weight="700" text-anchor="start">2</text>
+</g></svg>
