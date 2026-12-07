@@ -1,58 +1,56 @@
-![Inside AI and Data Science Pay. Median reported salary was $135K across 3,755 records, 67% of them senior-level.](assets/ai-compensation-cover.png)
+# The $135K Question
 
-# Inside AI & Data Science Pay
+### Who was behind the headline salary?
 
-[**Download the Power BI report ↗**](AI_Data_Science_Salary_Dashboard.pbix) · [Explore the data](ds_salaries.csv) · [Run the validation](#behind-the-numbers)
+**3,755 salary records** &nbsp;·&nbsp; **2020–2023** &nbsp;·&nbsp; **Built with Power BI + Python**
 
-The median reported salary was **$135,000**. Then I checked who was represented. **Two out of every three records were senior-level.** That changed how I read the headline number and became the question behind this dashboard.
+[**Download the Power BI dashboard ↗**](AI_Data_Science_Salary_Dashboard.pbix) &nbsp;·&nbsp; [View the dataset](ds_salaries.csv)
 
-## Start with the overview
+![Power BI salary analysis showing role rankings, pay distributions, and experience filters](Salary_Analysis.png)
 
-[![Power BI overview showing salary KPIs and compensation by experience and company size](overview.png)](overview.png)
+> [!IMPORTANT]
+> **67% of the salary records were senior-level.** That was the finding that changed how I read the $135,000 median. The mix of experience levels matters as much as the number itself.
 
-| What stood out | What the data showed |
-| --- | --- |
-| **$137.6K average reported salary** | The report standardizes compensation in USD across 3,755 records. |
-| **2,516 senior-level records** | Senior-level submissions make up 67% of the sample. |
-| **1,923 on-site records** | The sample also includes 1,643 fully remote and 189 hybrid submissions. |
+---
 
-## Explore the other two views
+## The experience gap
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="Salary_Analysis.png"><img src="Salary_Analysis.png" alt="Salary analysis showing role comparisons, pay distributions, and experience filters" width="100%"></a>
-      <br><strong>Salary Deep Dive</strong>
-      <br>Compare pay by role, experience level, and company size.
-      <br><a href="Salary_Analysis.png">Open full-size view ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="Global_Trends.png"><img src="Global_Trends.png" alt="Global trends showing work arrangements, annual counts, and a geographic map" width="100%"></a>
-      <br><strong>Global Trends</strong>
-      <br>Explore where submissions came from and how work arrangements were reported.
-      <br><a href="Global_Trends.png">Open full-size view ↗</a>
-    </td>
-  </tr>
-</table>
+| Entry-level average | Overall median | Executive-level average |
+| :---: | :---: | :---: |
+| **$78.5K** | **$135K** | **$194.9K** |
 
-## Behind the numbers
+Executive-level records averaged roughly **2.5×** the entry-level figure. The salary analysis page lets you filter by experience and see how role and company size change the comparison.
 
-I used **Python** to check required fields, missing values, and duplicate rows. In **Power BI**, I compared salaries in USD and built three interactive views. The Python role rankings use a minimum sample size to limit the influence of titles with only a handful of submissions.
+[![Power BI overview showing reported salary by experience and company size](overview.png)](overview.png)
+
+## Where work happened
+
+**1,923 on-site** &nbsp; / &nbsp; **1,643 fully remote** &nbsp; / &nbsp; **189 hybrid**
+
+The global view shows how salary submissions were distributed across locations, years, and work arrangements.
+
+[![Power BI global trends showing work arrangements, yearly submission counts, and a map](Global_Trends.png)](Global_Trends.png)
+
+---
+
+## Behind the dashboard
+
+I used **Python** to check for missing values, duplicates, and category coverage. I used **Power BI** to compare USD-standardized compensation and build three interactive report pages. The supporting Python script applies a minimum record count when ranking roles.
 
 > [!NOTE]
-> The dataset contains anonymous, self-reported salaries from 2020–2023. Chart labels such as “Total jobs,” “Most In-Demand,” and “Job Growth” refer to salary submissions in this sample.
+> These are anonymous, self-reported salary submissions. Chart labels such as “Total jobs,” “Most In-Demand,” and “Job Growth” refer to counts within this sample.
 
 <details>
-<summary><strong>Run the validation and summary script</strong></summary>
+<summary><strong>Reproduce the data checks</strong></summary>
 
 ```bash
 pip install -r requirements.txt
 python analysis/validate_and_summarize.py
 ```
 
+[Data dictionary](DATA_DICTIONARY.md) · [Original data source](https://github.com/foorilla/ai-jobs-net-salaries)
+
 </details>
 
-**Portfolio skills** · Data validation · KPI reporting · Technical documentation  
-**Operations applications** · Rack inventory reconciliation · Connectivity test reporting · Shift handoff summaries
-
-[Data dictionary](DATA_DICTIONARY.md) · [Original dataset](https://github.com/foorilla/ai-jobs-net-salaries)
+**Skills demonstrated** · Data validation · KPI reporting · Technical documentation  
+**Operations applications** · Rack inventories · Connectivity test records · Shift handoff reporting
