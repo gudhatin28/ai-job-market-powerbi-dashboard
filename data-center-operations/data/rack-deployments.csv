@@ -1,0 +1,121 @@
+Rack ID,Scheduled Week,Data Hall,Shift,Deployment Status,Rack and Stack,Cabling,Handoff Date
+RACK-001,2026-08-03,Hall B,Day,Ready for handoff,Complete,Complete,2026-08-06
+RACK-002,2026-08-03,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-06
+RACK-003,2026-08-03,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-07
+RACK-004,2026-08-03,Hall B,Night,Ready for handoff,Complete,Complete,2026-08-07
+RACK-005,2026-08-03,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-08
+RACK-006,2026-08-03,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-08
+RACK-007,2026-08-03,Hall B,Day,Ready for handoff,Complete,Complete,2026-08-09
+RACK-008,2026-08-03,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-09
+RACK-009,2026-08-03,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-10
+RACK-010,2026-08-03,Hall B,Night,Ready for handoff,Complete,Complete,2026-08-10
+RACK-011,2026-08-10,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-13
+RACK-012,2026-08-10,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-13
+RACK-013,2026-08-10,Hall B,Night,Ready for handoff,Complete,Complete,2026-08-14
+RACK-014,2026-08-10,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-14
+RACK-015,2026-08-10,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-15
+RACK-016,2026-08-10,Hall B,Day,Ready for handoff,Complete,Complete,2026-08-15
+RACK-017,2026-08-10,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-16
+RACK-018,2026-08-10,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-16
+RACK-019,2026-08-10,Hall B,Night,Ready for handoff,Complete,Complete,2026-08-17
+RACK-020,2026-08-10,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-17
+RACK-021,2026-08-17,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-20
+RACK-022,2026-08-17,Hall B,Night,Ready for handoff,Complete,Complete,2026-08-20
+RACK-023,2026-08-17,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-21
+RACK-024,2026-08-17,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-21
+RACK-025,2026-08-17,Hall B,Day,Ready for handoff,Complete,Complete,2026-08-22
+RACK-026,2026-08-17,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-22
+RACK-027,2026-08-17,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-23
+RACK-028,2026-08-17,Hall B,Night,Ready for handoff,Complete,Complete,2026-08-23
+RACK-029,2026-08-17,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-24
+RACK-030,2026-08-17,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-24
+RACK-031,2026-08-24,Hall B,Night,Ready for handoff,Complete,Complete,2026-08-27
+RACK-032,2026-08-24,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-27
+RACK-033,2026-08-24,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-28
+RACK-034,2026-08-24,Hall B,Day,Ready for handoff,Complete,Complete,2026-08-28
+RACK-035,2026-08-24,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-29
+RACK-036,2026-08-24,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-29
+RACK-037,2026-08-24,Hall B,Night,Ready for handoff,Complete,Complete,2026-08-30
+RACK-038,2026-08-24,Hall A,Day,Ready for handoff,Complete,Complete,2026-08-30
+RACK-039,2026-08-24,Hall A,Night,Ready for handoff,Complete,Complete,2026-08-31
+RACK-040,2026-08-24,Hall B,Day,Ready for handoff,Complete,Complete,2026-08-31
+RACK-041,2026-08-31,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-03
+RACK-042,2026-08-31,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-03
+RACK-043,2026-08-31,Hall B,Day,Ready for handoff,Complete,Complete,2026-09-04
+RACK-044,2026-08-31,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-04
+RACK-045,2026-08-31,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-05
+RACK-046,2026-08-31,Hall B,Night,Ready for handoff,Complete,Complete,2026-09-05
+RACK-047,2026-08-31,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-06
+RACK-048,2026-08-31,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-06
+RACK-049,2026-08-31,Hall B,Day,Ready for handoff,Complete,Complete,2026-09-07
+RACK-050,2026-08-31,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-07
+RACK-051,2026-09-07,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-10
+RACK-052,2026-09-07,Hall B,Day,Ready for handoff,Complete,Complete,2026-09-10
+RACK-053,2026-09-07,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-11
+RACK-054,2026-09-07,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-11
+RACK-055,2026-09-07,Hall B,Night,Ready for handoff,Complete,Complete,2026-09-12
+RACK-056,2026-09-07,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-12
+RACK-057,2026-09-07,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-13
+RACK-058,2026-09-07,Hall B,Day,Ready for handoff,Complete,Complete,2026-09-13
+RACK-059,2026-09-07,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-14
+RACK-060,2026-09-07,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-14
+RACK-061,2026-09-14,Hall B,Day,Ready for handoff,Complete,Complete,2026-09-17
+RACK-062,2026-09-14,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-17
+RACK-063,2026-09-14,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-18
+RACK-064,2026-09-14,Hall B,Night,Ready for handoff,Complete,Complete,2026-09-18
+RACK-065,2026-09-14,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-19
+RACK-066,2026-09-14,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-19
+RACK-067,2026-09-14,Hall B,Day,Ready for handoff,Complete,Complete,2026-09-20
+RACK-068,2026-09-14,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-20
+RACK-069,2026-09-14,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-21
+RACK-070,2026-09-14,Hall B,Night,Ready for handoff,Complete,Complete,2026-09-21
+RACK-071,2026-09-21,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-24
+RACK-072,2026-09-21,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-24
+RACK-073,2026-09-21,Hall B,Night,Ready for handoff,Complete,Complete,2026-09-25
+RACK-074,2026-09-21,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-25
+RACK-075,2026-09-21,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-26
+RACK-076,2026-09-21,Hall B,Day,Ready for handoff,Complete,Complete,2026-09-26
+RACK-077,2026-09-21,Hall A,Night,Ready for handoff,Complete,Complete,2026-09-27
+RACK-078,2026-09-21,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-27
+RACK-079,2026-09-21,Hall B,Night,Ready for handoff,Complete,Complete,2026-09-28
+RACK-080,2026-09-21,Hall A,Day,Ready for handoff,Complete,Complete,2026-09-28
+RACK-081,2026-09-28,Hall A,Day,Ready for handoff,Complete,Complete,2026-10-01
+RACK-082,2026-09-28,Hall B,Night,Ready for handoff,Complete,Complete,2026-10-01
+RACK-083,2026-09-28,Hall A,Day,Ready for handoff,Complete,Complete,2026-10-02
+RACK-084,2026-09-28,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-02
+RACK-085,2026-09-28,Hall B,Day,Blocked,Complete,Complete,
+RACK-086,2026-09-28,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-03
+RACK-087,2026-09-28,Hall A,Day,Ready for handoff,Complete,Complete,2026-10-04
+RACK-088,2026-09-28,Hall B,Night,Ready for handoff,Complete,Complete,2026-10-04
+RACK-089,2026-09-28,Hall A,Day,Ready for handoff,Complete,Complete,2026-10-05
+RACK-090,2026-09-28,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-05
+RACK-091,2026-10-05,Hall B,Night,Ready for handoff,Complete,Complete,2026-10-08
+RACK-092,2026-10-05,Hall A,Day,Ready for handoff,Complete,Complete,2026-10-08
+RACK-093,2026-10-05,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-09
+RACK-094,2026-10-05,Hall B,Day,Ready for handoff,Complete,Complete,2026-10-09
+RACK-095,2026-10-05,Hall A,Night,In progress,Complete,Pending,
+RACK-096,2026-10-05,Hall A,Day,In progress,Complete,Pending,
+RACK-097,2026-10-05,Hall B,Night,Ready for handoff,Complete,Complete,2026-10-11
+RACK-098,2026-10-05,Hall A,Day,Blocked,Complete,Complete,
+RACK-099,2026-10-05,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-12
+RACK-100,2026-10-05,Hall B,Day,In progress,Pending,Pending,
+RACK-101,2026-10-12,Hall A,Day,Blocked,Complete,Complete,
+RACK-102,2026-10-12,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-15
+RACK-103,2026-10-12,Hall B,Day,Ready for handoff,Complete,Complete,2026-10-16
+RACK-104,2026-10-12,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-16
+RACK-105,2026-10-12,Hall A,Day,Ready for handoff,Complete,Complete,2026-10-17
+RACK-106,2026-10-12,Hall B,Night,Ready for handoff,Complete,Complete,2026-10-17
+RACK-107,2026-10-12,Hall A,Day,In progress,Complete,Pending,
+RACK-108,2026-10-12,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-18
+RACK-109,2026-10-12,Hall B,Day,Ready for handoff,Complete,Complete,2026-10-19
+RACK-110,2026-10-12,Hall A,Night,In progress,Pending,Pending,
+RACK-111,2026-10-19,Hall A,Night,In progress,Complete,Pending,
+RACK-112,2026-10-19,Hall B,Day,In progress,Complete,Pending,
+RACK-113,2026-10-19,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-23
+RACK-114,2026-10-19,Hall A,Day,Blocked,Complete,Complete,
+RACK-115,2026-10-19,Hall B,Night,Ready for handoff,Complete,Complete,2026-10-24
+RACK-116,2026-10-19,Hall A,Day,Ready for handoff,Complete,Complete,2026-10-24
+RACK-117,2026-10-19,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-25
+RACK-118,2026-10-19,Hall B,Day,Ready for handoff,Complete,Complete,2026-10-25
+RACK-119,2026-10-19,Hall A,Night,Ready for handoff,Complete,Complete,2026-10-26
+RACK-120,2026-10-19,Hall A,Day,In progress,Pending,Pending,

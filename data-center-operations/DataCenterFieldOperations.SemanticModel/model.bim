@@ -1,0 +1,320 @@
+{
+  "name": "DataCenterFieldOperations",
+  "compatibilityLevel": 1601,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Deployments",
+        "columns": [
+          {
+            "name": "Rack ID",
+            "dataType": "string",
+            "sourceColumn": "Rack ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Scheduled Week",
+            "dataType": "string",
+            "sourceColumn": "Scheduled Week",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Data Hall",
+            "dataType": "string",
+            "sourceColumn": "Data Hall",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Shift",
+            "dataType": "string",
+            "sourceColumn": "Shift",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Deployment Status",
+            "dataType": "string",
+            "sourceColumn": "Deployment Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rack and Stack",
+            "dataType": "string",
+            "sourceColumn": "Rack and Stack",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Cabling",
+            "dataType": "string",
+            "sourceColumn": "Cabling",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Handoff Date",
+            "dataType": "string",
+            "sourceColumn": "Handoff Date",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Racks in Scope",
+            "expression": "COALESCE(COUNTROWS('Deployments'), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Ready for Handoff",
+            "expression": "COALESCE(CALCULATE(COUNTROWS('Deployments'), KEEPFILTERS('Deployments'[Deployment Status] = \"Ready for handoff\")), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Racks in Progress",
+            "expression": "COALESCE(CALCULATE(COUNTROWS('Deployments'), KEEPFILTERS('Deployments'[Deployment Status] = \"In progress\")), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Blocked Racks",
+            "expression": "COALESCE(CALCULATE(COUNTROWS('Deployments'), KEEPFILTERS('Deployments'[Deployment Status] = \"Blocked\")), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Handoff Readiness",
+            "expression": "DIVIDE([Ready for Handoff], [Racks in Scope])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Racks by Status",
+            "expression": "COUNTROWS('Deployments')",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Deployments",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Records = Json.Document(Binary.Decompress(Binary.FromText(\"tZnNahtBEIRfRehswfT8z9F2DgmBEHw1PohIlk0Uydi++O2jEHC6km02mu65mJUGquar1pZHq9vb5c3l9eeVc7S8WHrn88rVlQunFx/X+/3i6nTxYf12+nuzXW/eFvfH58XD+rA53t+f3rs+/njab1+3ePmukpd3F+/6flL/8nTx5XH38GrgEESHboLC9aOYkIIAHJI9QeX6ecQMwKHYf4oa168jCMChmc+AHNM/vbD/FKED4YpJRhS4gxcdujMC/TCpr8wocodoTwD6acQMEnfIYkbdBKBfRhDwvqZqPwPQb2JCCgLe197ZE4A+4YqBvudN4f2kvi4hdAj2BMT1o6ivIACHJGbUTeC5fh5BAA7Ffga8rX0VE1IQgEOzJ+BtHdyIGYAD4YpNRrwrgp90UGUE+kHUVxDws2OIYkbdBKCfRhDws2PI9jMA/SIm1E8QeF+Hak6A+m3ADALv6+jEjLoJQJ9wRZ1Q+/UtgOl7Ub83ob8dwqRDf0Infd51MY4gAIdkPwN+9o1ZTEhBAA7FnoCffWMdMQNwaGJG3QT8/01yIwjAgXDFxAG+iSc/6aDJCPXDCALedimKDt0EoJ/EhBQE/PSbsj0B6JcRM+B9naqYUTcB6LcRBLyvs7OfAegTrlgkxJsi+0l9ZULgEESHbgJ+9s1RTEhBAA7JnoCffXMeMQNwKGJGvQTwLCTXAQTo0MxnAM9CihMTUhCAA+GKTUa8K4oXHbozAv0wqa/MiJ8dS7QnAP00Ygb87FiymFE3AeiXEQS8r0u1nwHoNzEhBQHv6+rsCUCfcEWrT27leFNUP6mvSOgfh2BPwE+ONYr6CgJwSGJGvwmu9sdv37cbUZVr5RG75efQWuzz5s1cq5iGggAcmj0Bb+bmRswAHAhXbDLivdD8pIMqI9APor6CgJ8TWxQz6iYA/TRL8OmweHo+7p63Ly8o+HV72DwednjrtjwT+ZlyReTvTxieCrQ6s+Ezequ12TQ7dstalpwT85iK90+mU+mSI/RRsJPzopaCPXGHMOmguRf4b/jk4ggCcEgzeXfoF66fxYQUBOBQZgjOur3J1RGRV+7QxEi6I2cFSuRmCc66JYnQSVvIRH5SUGqMWbkwu7/zE+U/wBNF0eHsUqIkwit2G7lDntmtVr+MyJvXKlUxo24C0G8jCHitejczg/+5A+9+Ag==\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Typed = #table(type table [#\"Rack ID\" = text, #\"Scheduled Week\" = text, #\"Data Hall\" = text, #\"Shift\" = text, #\"Deployment Status\" = text, #\"Rack and Stack\" = text, #\"Cabling\" = text, #\"Handoff Date\" = text], Records)",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Connectivity",
+        "columns": [
+          {
+            "name": "Link ID",
+            "dataType": "string",
+            "sourceColumn": "Link ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rack ID",
+            "dataType": "string",
+            "sourceColumn": "Rack ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Medium",
+            "dataType": "string",
+            "sourceColumn": "Medium",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Link Role",
+            "dataType": "string",
+            "sourceColumn": "Link Role",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Current Result",
+            "dataType": "string",
+            "sourceColumn": "Current Result",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Issue",
+            "dataType": "string",
+            "sourceColumn": "Issue",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Links in Scope",
+            "expression": "COALESCE(COUNTROWS('Connectivity'), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Validated Links",
+            "expression": "COALESCE(CALCULATE(COUNTROWS('Connectivity'), KEEPFILTERS('Connectivity'[Current Result] IN { \"Pass\", \"Fail\" })), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Failed Links",
+            "expression": "COALESCE(CALCULATE(COUNTROWS('Connectivity'), KEEPFILTERS('Connectivity'[Current Result] = \"Fail\")), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Link Pass Rate",
+            "expression": "DIVIDE([Passed Links], [Validated Links])",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Passed Links",
+            "expression": "COALESCE(CALCULATE(COUNTROWS('Connectivity'), KEEPFILTERS('Connectivity'[Current Result] = \"Pass\")), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Links by Result",
+            "expression": "COUNTROWS('Connectivity')",
+            "formatString": "#,0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Connectivity",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Records = Json.Document(Binary.Decompress(Binary.FromText(\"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\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Typed = #table(type table [#\"Link ID\" = text, #\"Rack ID\" = text, #\"Medium\" = text, #\"Link Role\" = text, #\"Current Result\" = text, #\"Issue\" = text], Records)",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Tickets",
+        "columns": [
+          {
+            "name": "Ticket ID",
+            "dataType": "string",
+            "sourceColumn": "Ticket ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Rack ID",
+            "dataType": "string",
+            "sourceColumn": "Rack ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Opened Date",
+            "dataType": "string",
+            "sourceColumn": "Opened Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Priority",
+            "dataType": "string",
+            "sourceColumn": "Priority",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Issue Category",
+            "dataType": "string",
+            "sourceColumn": "Issue Category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Action or Next Step",
+            "dataType": "string",
+            "sourceColumn": "Action or Next Step",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Closed Date",
+            "dataType": "string",
+            "sourceColumn": "Closed Date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Hours to Resolve",
+            "dataType": "int64",
+            "sourceColumn": "Hours to Resolve",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Tickets",
+            "expression": "COALESCE(COUNTROWS('Tickets'), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Unresolved Tickets",
+            "expression": "COALESCE(CALCULATE(COUNTROWS('Tickets'), KEEPFILTERS('Tickets'[Status] IN { \"Open\", \"In progress\" })), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Resolved Tickets",
+            "expression": "COALESCE(CALCULATE(COUNTROWS('Tickets'), KEEPFILTERS('Tickets'[Status] = \"Resolved\")), 0)",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Median Resolution Hours",
+            "expression": "CALCULATE(MEDIAN('Tickets'[Hours to Resolve]), KEEPFILTERS('Tickets'[Status] = \"Resolved\"))",
+            "formatString": "0.0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Tickets",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Records = Json.Document(Binary.Decompress(Binary.FromText(\"zZdda9swFIb/ish1CpL8vbtRGCsdWxlhN2UXqi0noo5kZDel/36KP3ROMmWwdU0DvTDhWOfxez5e9f5+sbpdXVHKFsvF94/Xt9Mjpzy9ovkVjVY0/0Cp+3O/fjV2Kxr38Ek9SEtKo7UsezM89WKrtOiV0fuTZGeanazc443uWhdEhK5I2Uih4bUl6TdSEyvtkyam7VUpGrITjarmcxAGi2aM5OdypuZAHePwOEh9bdrWYTdKP5LKPB+BXm9k+bgnIq3oy82M6UAG9p20qn4ZXxZ1786xspMOVK8PM3M+Z2YxkEaelHEUz2iQ9It59oJYWUq1c1TmWdpTyKKuHausSD1Uxn3BZqC2ctJTnjzPozCEHuWAHgN6guP5RbQGc7XOZow4A+zEY/MIx+dB7BtdGmv3NK2xPdmKth0ri3h/jC3wYJy4UletUbrviFgLpbt+7Jzp3fGTpgN9S2GKYsW82ByJnQJ1ehh/KX3C6Yoz3ydI8MyjR3gYeRJEvzONsKp/IVvVbSd1ftd6wpxjg7IOX4ETpisKM4i0zQEww/HZJXQEz1fMy8qRrIWnjmH8Ctcf77PjhswsnTODvIwCaI7DwxbyVvUvhu3vlWSgJAOPS1IcH56t8y6yYr9/ATtmgA0mlxRH8e/TAC4zS+bMSF/wuDTD4eH5Ov/uKvbLH8gjpDF4XEYP4y+hNdzKHRjG1qCADR6X4ZHj4fvPWTdaMSx+LzZHYoPH5QzHh8U+Q0Nz58axbwukL1hajndvFL61BUi/tVK/lnKx1E9NA1BgY7nfB4yeMoQ32rNjQlb4PYvqC45VcBwfvgicdZj2GO564IvNodgc/KvIcfxBW35W682fRulGk9aatatf93+m6aj63JsYoxRThk3szmV1YFMBXf0dkGg61JlG18pufV/ailSycbvTjl3w1A6LdU/UbVTdk4371dR1gIwDGUNk//h/wsT3qpIfE0ZAGGHC8A3l7AY1ojCPwlBzeoNiDJedpe9e9gTIYkTGaWBsQssoODF/s4+Ogby9MI6l4ifuoW8v1c9f\", BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Typed = #table(type table [#\"Ticket ID\" = text, #\"Rack ID\" = text, #\"Opened Date\" = text, #\"Priority\" = text, #\"Issue Category\" = text, #\"Status\" = text, #\"Action or Next Step\" = text, #\"Closed Date\" = text, #\"Hours to Resolve\" = nullable number], Records)",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "DeploymentsToConnectivity",
+        "fromTable": "Connectivity",
+        "fromColumn": "Rack ID",
+        "toTable": "Deployments",
+        "toColumn": "Rack ID",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "DeploymentsToTickets",
+        "fromTable": "Tickets",
+        "fromColumn": "Rack ID",
+        "toTable": "Deployments",
+        "toColumn": "Rack ID",
+        "fromCardinality": "many",
+        "toCardinality": "one",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ]
+  }
+}
