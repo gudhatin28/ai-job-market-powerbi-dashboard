@@ -1,50 +1,56 @@
-# AI & Data Science Compensation Dashboard
+![Inside AI Compensation — an interactive Power BI case study](https://capsule-render.vercel.app/api?type=waving&color=0%3A172554%2C50%3A6D28D9%2C100%3A0891B2&height=210&section=header&text=Inside%20AI%20Compensation&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=An%20interactive%20Power%20BI%20case%20study&descSize=17&descAlignY=58)
 
-**Power BI case study · 3,755 salary records · 2020–2023**
+<p align="center">
+  <img alt="3,755 salary records" src="https://img.shields.io/badge/3%2C755-Salary%20records-0E7490?style=for-the-badge&amp;labelColor=201A32">
+  <img alt="$135K median salary" src="https://img.shields.io/badge/%24135K-Median%20salary-7C3AED?style=for-the-badge&amp;labelColor=201A32">
+  <img alt="67% senior-level records" src="https://img.shields.io/badge/67%25-Senior%20level-BE185D?style=for-the-badge&amp;labelColor=201A32">
+</p>
 
-The median reported salary was **$135,000**. But **67% of the records came from senior-level professionals**. I built this dashboard to explore what the headline figure leaves out, including how pay varies by experience level, role, company size, and work arrangement.
+<h2 align="center">The median salary was $135K. Who was behind that number?</h2>
 
-| Salary records | Median reported salary | Average reported salary | Senior-level records |
-| :---: | :---: | :---: | :---: |
-| **3,755** | **$135,000** | **$137,570** | **67%** |
+I built this three-page Power BI dashboard to explore **3,755 AI and data science salary records from 2020–2023**. Senior-level professionals accounted for two-thirds of the sample, a detail that changes how you read the headline figure.
 
-[Power BI report](AI_Data_Science_Salary_Dashboard.pbix) · [Dataset](ds_salaries.csv) · [Data dictionary](DATA_DICTIONARY.md)
+[![Download the Power BI report](https://img.shields.io/badge/Power%20BI-Open%20report-F2C811?style=for-the-badge&logo=powerbi&logoColor=F2C811&labelColor=201A32)](AI_Data_Science_Salary_Dashboard.pbix)  
+[Browse the dataset](ds_salaries.csv) · [Read the data dictionary](DATA_DICTIONARY.md)
 
-## Explore the dashboard
+---
 
-### 1. Market overview · Who is in the sample?
+## 🔵 Market Overview
 
-Senior-level professionals accounted for **2,516 of the 3,755 records**. The overview compares reported pay by experience level and company size, giving readers context before they use the overall average as a benchmark.
+**Start here.** See how reported compensation varies by experience and company size, and check how many salary records are behind the headline figures.
 
-![Power BI overview showing reported salary by experience level and company size](overview.png)
+![Market overview showing salary KPIs and compensation by experience and company size](overview.png)
 
-### 2. Salary analysis · How much does experience change the picture?
+## 🟣 Salary Deep Dive
 
-Executive-level records averaged **$194,900**, compared with **$78,500** for entry-level records. This page lets readers compare roles, filter by experience level, and see how reported pay is distributed.
+**$78.5K vs. $194.9K.** That’s how average reported salaries compared for entry-level and executive-level records in this sample. Use the experience slicer to explore role comparisons and salary distributions.
 
-![Power BI salary analysis showing role comparisons, salary distribution, and an experience-level filter](Salary_Analysis.png)
+![Salary analysis showing role rankings, salary distributions, and experience filters](Salary_Analysis.png)
 
-### 3. Global trends · Where did the submissions come from?
+## 🟠 Global Trends
 
-The sample included **1,923 on-site**, **1,643 fully remote**, and **189 hybrid** records. This page shows how submissions were distributed by work arrangement, location, and year.
+**Where and how did people work?** The sample included **1,923 on-site**, **1,643 fully remote**, and **189 hybrid** salary submissions. The charts show how the records were distributed across locations and years.
 
-![Power BI global trends showing work arrangements, annual record counts, and geographic distribution](Global_Trends.png)
+![Global trends showing work arrangements, annual salary submission counts, and a map](Global_Trends.png)
 
-## How I built and checked it
+---
 
-- **Validated the source data in Python.** I checked required fields, missing values, duplicate rows, and category coverage.
-- **Made comparisons consistent.** I used standardized USD salaries and applied a minimum record count in the Python role rankings so that a handful of submissions would carry less weight.
-- **Documented what each metric counts.** The data is self-reported. Labels such as “Total jobs,” “Most In-Demand,” and “Job Growth” in the screenshots refer to the number or distribution of salary submissions in this dataset.
+### 🛠️ Behind the dashboard
 
-## Reproduce the checks
+I used **Python and pandas** to check for missing and duplicate records, **USD-standardized salaries** to compare compensation across currencies, and **Power BI** to make the results interactive. The Python role rankings use a minimum record threshold to limit the influence of very small groups.
+
+The dataset contains anonymous, self-reported salaries. Labels such as “Total jobs,” “Most In-Demand,” and “Job Growth” in the screenshots describe salary submissions in the sample.
+
+<details>
+<summary><strong>Run the validation checks</strong></summary>
 
 ```bash
 pip install -r requirements.txt
 python analysis/validate_and_summarize.py
 ```
 
-**Source** [Global AI/ML/Data Science Salary Index](https://github.com/foorilla/ai-jobs-net-salaries)
+</details>
 
-**Skills demonstrated** Power BI · Python · Data validation · KPI reporting · Technical documentation
+**Portfolio takeaway** · The same workflow of validating records, monitoring KPIs, and documenting findings applies to rack inventories, connectivity test logs, and ticket queues.
 
-The same reporting workflow applies to operational records such as rack inventories, connectivity checks, and ticket queues.
+**Data source** · [Global AI/ML/Data Science Salary Index](https://github.com/foorilla/ai-jobs-net-salaries)
