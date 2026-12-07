@@ -1,4 +1,4 @@
-![Inside AI and Data Science Pay. The median reported salary was $135K across 3,755 records, 67% of them senior-level. Average pay was $78.5K for entry-level and $194.9K for executive-level records.](assets/ai-compensation-cover.png)
+![Inside AI and Data Science Pay. Median reported salary was $135K across 3,755 records, 67% of them senior-level.](assets/ai-compensation-cover.png)
 
 # Inside AI & Data Science Pay
 
@@ -10,9 +10,9 @@ The median reported salary was **$135,000**. Then I checked who was represented.
 
 [![Power BI overview showing salary KPIs and compensation by experience and company size](overview.png)](overview.png)
 
-| What the dashboard tracks | What surfaced in the sample |
+| What stood out | What the data showed |
 | --- | --- |
-| **$137.6K average reported salary** | The report standardizes compensation in USD. |
+| **$137.6K average reported salary** | The report standardizes compensation in USD across 3,755 records. |
 | **2,516 senior-level records** | Senior-level submissions make up 67% of the sample. |
 | **1,923 on-site records** | The sample also includes 1,643 fully remote and 189 hybrid submissions. |
 
@@ -21,13 +21,13 @@ The median reported salary was **$135,000**. Then I checked who was represented.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="Salary_Analysis.png"><img src="Salary_Analysis.png" alt="Salary Analysis page with role comparisons, pay distributions, and experience filters" width="100%"></a>
+      <a href="Salary_Analysis.png"><img src="Salary_Analysis.png" alt="Salary analysis showing role comparisons, pay distributions, and experience filters" width="100%"></a>
       <br><strong>Salary Deep Dive</strong>
-      <br>See how pay varies by role, experience level, and company size.
+      <br>Compare pay by role, experience level, and company size.
       <br><a href="Salary_Analysis.png">Open full-size view ↗</a>
     </td>
     <td width="50%" valign="top">
-      <a href="Global_Trends.png"><img src="Global_Trends.png" alt="Global Trends page with work-arrangement breakdown, annual counts, and a map" width="100%"></a>
+      <a href="Global_Trends.png"><img src="Global_Trends.png" alt="Global trends showing work arrangements, annual counts, and a geographic map" width="100%"></a>
       <br><strong>Global Trends</strong>
       <br>Explore where submissions came from and how work arrangements were reported.
       <br><a href="Global_Trends.png">Open full-size view ↗</a>
@@ -37,10 +37,10 @@ The median reported salary was **$135,000**. Then I checked who was represented.
 
 ## Behind the numbers
 
-I used **Python** to check required fields, missing values, and duplicates. In **Power BI**, I compared salaries in USD and built three views to explore the records. The Python role rankings use a minimum sample-size threshold so a title with only a few submissions doesn’t lead the comparison.
+I used **Python** to check required fields, missing values, and duplicate rows. In **Power BI**, I compared salaries in USD and built three interactive views. The Python role rankings use a minimum sample size to limit the influence of titles with only a handful of submissions.
 
 > [!NOTE]
-> The dataset contains anonymous, self-reported salary records from 2020–2023. Labels in the original charts such as “Total jobs,” “Most In-Demand,” and “Job Growth” reflect submission counts in the sample.
+> The dataset contains anonymous, self-reported salaries from 2020–2023. Chart labels such as “Total jobs,” “Most In-Demand,” and “Job Growth” refer to salary submissions in this sample.
 
 <details>
 <summary><strong>Run the validation and summary script</strong></summary>
