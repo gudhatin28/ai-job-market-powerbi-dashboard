@@ -1,0 +1,27 @@
+Ticket ID,Rack ID,Opened Date,Priority,Issue Category,Status,Action or Next Step,Closed Date,Hours to Resolve
+TKT-001,RACK-001,2026-08-03T08:00:00,Normal,Fiber connector contamination,Resolved,"Inspect and clean connector, then rerun optical validation",2026-08-03T13:00:00,5
+TKT-002,RACK-004,2026-08-04T08:00:00,Normal,Copper link down,Resolved,Check the patch connection and verify link after reseating,2026-08-04T22:00:00,14
+TKT-003,RACK-012,2026-08-10T08:00:00,Normal,Low optical receive power,Resolved,Check the affected fiber path and revalidate optical receive power,2026-08-11T22:00:00,38
+TKT-004,RACK-015,2026-08-12T08:00:00,Normal,Fiber connector contamination,Resolved,"Inspect and clean connector, then rerun optical validation",2026-08-14T07:00:00,47
+TKT-005,RACK-023,2026-08-18T08:00:00,Normal,Incorrect port mapping,Resolved,Verify both endpoints against the port map and correct the patch,2026-08-19T12:00:00,28
+TKT-006,RACK-026,2026-08-19T08:00:00,Normal,Low optical receive power,Resolved,Check the affected fiber path and revalidate optical receive power,2026-08-20T21:00:00,37
+TKT-007,RACK-034,2026-08-25T08:00:00,Normal,Polarity mismatch,Resolved,Verify fiber polarity and correct the patch path,2026-08-26T02:00:00,18
+TKT-008,RACK-037,2026-08-27T08:00:00,Normal,Incorrect port mapping,Resolved,Verify both endpoints against the port map and correct the patch,2026-08-28T11:00:00,27
+TKT-009,RACK-045,2026-09-02T08:00:00,Normal,Copper link down,Resolved,Check the patch connection and verify link after reseating,2026-09-02T16:00:00,8
+TKT-010,RACK-048,2026-09-03T08:00:00,Normal,Polarity mismatch,Resolved,Verify fiber polarity and correct the patch path,2026-09-04T01:00:00,17
+TKT-011,RACK-056,2026-09-09T08:00:00,Normal,Fiber connector contamination,Resolved,"Inspect and clean connector, then rerun optical validation",2026-09-11T01:00:00,41
+TKT-012,RACK-059,2026-09-11T08:00:00,Normal,Copper link down,Resolved,Check the patch connection and verify link after reseating,2026-09-11T15:00:00,7
+TKT-013,RACK-067,2026-09-17T08:00:00,Normal,Low optical receive power,Resolved,Check the affected fiber path and revalidate optical receive power,2026-09-18T15:00:00,31
+TKT-014,RACK-070,2026-09-18T08:00:00,Normal,Fiber connector contamination,Resolved,"Inspect and clean connector, then rerun optical validation",2026-09-20T00:00:00,40
+TKT-015,RACK-078,2026-09-24T08:00:00,Normal,Incorrect port mapping,Resolved,Verify both endpoints against the port map and correct the patch,2026-09-25T05:00:00,21
+TKT-016,RACK-081,2026-09-28T08:00:00,Normal,Copper link down,Resolved,Check the patch connection and verify link after reseating,2026-09-29T14:00:00,30
+TKT-017,RACK-085,2026-09-30T08:00:00,Normal,Copper link down,Open,Check the patch connection and verify link after reseating,,
+TKT-018,RACK-089,2026-10-02T08:00:00,Normal,Polarity mismatch,Resolved,Verify fiber polarity and correct the patch path,2026-10-02T19:00:00,11
+TKT-019,RACK-092,2026-10-05T08:00:00,Normal,Fiber connector contamination,Resolved,"Inspect and clean connector, then rerun optical validation",2026-10-06T04:00:00,20
+TKT-020,RACK-098,2026-10-08T08:00:00,High,Incorrect port mapping,In progress,Verify both endpoints against the port map and correct the patch,,
+TKT-021,RACK-100,2026-10-09T08:00:00,Normal,Pending patch materials,Open,Confirm patch cord delivery and update the shift handoff,,
+TKT-022,RACK-101,2026-10-12T08:00:00,Normal,Fiber connector contamination,Open,"Inspect and clean connector, then rerun optical validation",,
+TKT-023,RACK-103,2026-10-13T08:00:00,Normal,Low optical receive power,Resolved,Check the affected fiber path and revalidate optical receive power,2026-10-13T18:00:00,10
+TKT-024,RACK-110,2026-10-16T08:00:00,Normal,Pending patch materials,Open,Confirm patch cord delivery and update the shift handoff,,
+TKT-025,RACK-114,2026-10-20T08:00:00,High,Polarity mismatch,In progress,Verify fiber polarity and correct the patch path,,
+TKT-026,RACK-120,2026-10-23T08:00:00,Normal,Pending patch materials,Open,Confirm patch cord delivery and update the shift handoff,,

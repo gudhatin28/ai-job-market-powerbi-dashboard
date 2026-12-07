@@ -1,0 +1,193 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "00000000000000000014",
+  "position": {
+    "x": 24,
+    "y": 605,
+    "z": 20000,
+    "height": 330,
+    "width": 1230,
+    "tabOrder": 20000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Deployments"
+                    }
+                  },
+                  "Property": "Rack ID"
+                }
+              },
+              "queryRef": "Deployments.Rack ID",
+              "nativeQueryRef": "Rack ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Deployments"
+                    }
+                  },
+                  "Property": "Scheduled Week"
+                }
+              },
+              "queryRef": "Deployments.Scheduled Week",
+              "nativeQueryRef": "Scheduled Week"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Deployments"
+                    }
+                  },
+                  "Property": "Data Hall"
+                }
+              },
+              "queryRef": "Deployments.Data Hall",
+              "nativeQueryRef": "Data Hall"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Deployments"
+                    }
+                  },
+                  "Property": "Shift"
+                }
+              },
+              "queryRef": "Deployments.Shift",
+              "nativeQueryRef": "Shift"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Deployments"
+                    }
+                  },
+                  "Property": "Deployment Status"
+                }
+              },
+              "queryRef": "Deployments.Deployment Status",
+              "nativeQueryRef": "Deployment Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Deployments"
+                    }
+                  },
+                  "Property": "Rack and Stack"
+                }
+              },
+              "queryRef": "Deployments.Rack and Stack",
+              "nativeQueryRef": "Rack and Stack"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Deployments"
+                    }
+                  },
+                  "Property": "Cabling"
+                }
+              },
+              "queryRef": "Deployments.Cabling",
+              "nativeQueryRef": "Cabling"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Deployments"
+                    }
+                  },
+                  "Property": "Handoff Date"
+                }
+              },
+              "queryRef": "Deployments.Handoff Date",
+              "nativeQueryRef": "Handoff Date"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Deployments"
+                  }
+                },
+                "Property": "Scheduled Week"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rack handoff register'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#112B46'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

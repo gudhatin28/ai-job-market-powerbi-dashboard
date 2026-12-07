@@ -1,8 +1,0 @@
-{
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
-  "name": "684c7b1908b94ae49bbc",
-  "displayName": "QRQC Follow-up",
-  "displayOption": "FitToPage",
-  "height": 720,
-  "width": 1280
-}
